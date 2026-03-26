@@ -1,0 +1,1 @@
+﻿id,reason_raw,reason_clean_basic,char_len,is_empty,is_too_short_lvl1,is_too_short_lvl2,is_low_info,is_exact_duplicate,exact_duplicate_freq,drop_flag,drop_reason
